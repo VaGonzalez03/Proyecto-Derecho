@@ -1,0 +1,212 @@
+:root {
+    --bg-outer: #f5f2ec;
+    --bg-screen: #faf8f5;
+    --bg-card: #ffffff;
+    --bg-soft: #efeae1;
+    --accent: #185a50;
+    --accent-hover: #12443c;
+    --accent-soft: #e6f0ee;
+    --text-primary: #182220;
+    --text-secondary: #4e5b58;
+    --border-frame: #d8d1c5;
+    --shadow-screen: 0 18px 45px rgba(24, 34, 32, 0.08);
+    --font-serif: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+    --font-sans: 'Plus Jakarta Sans', 'Segoe UI', Roboto, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-outer);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Marco general tipo pantalla */
+#login-container {
+    background-color: var(--bg-screen);
+    width: 100%;
+    max-width: 1120px;
+    min-height: 660px;
+    border: 1.5px solid var(--border-frame);
+    border-radius: 28px;
+    padding: 26px 36px 36px;
+    box-shadow: var(--shadow-screen);
+    display: flex;
+    flex-direction: column;
+}
+
+/* Cabecera con botón Volver al inicio */
+.login-header {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.back-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: var(--text-primary);
+    background-color: var(--bg-card);
+    border: 1.4px solid var(--border-frame);
+    border-radius: 999px;
+    padding: 8px 18px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.back-btn:hover {
+    border-color: var(--accent);
+    background-color: var(--accent-soft);
+    color: var(--accent);
+}
+
+/* Contenido central */
+.login-main {
+    max-width: 370px;
+    width: 100%;
+    margin: 24px auto 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.login-main h1 {
+    font-family: var(--font-serif);
+    font-size: clamp(2.5rem, 4.2vw, 3.3rem);
+    font-weight: 400;
+    line-height: 1.04;
+    color: var(--text-primary);
+    margin-bottom: 22px;
+}
+
+.login-main h1 em {
+    font-style: italic;
+}
+
+/* Avatar circular */
+.profile-avatar-box {
+    width: 76px;
+    height: 76px;
+    border-radius: 50%;
+    background-color: var(--bg-soft);
+    border: 1.5px solid var(--border-frame);
+    color: var(--text-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    margin-bottom: 26px;
+}
+
+.profile-avatar-box svg {
+    width: 100%;
+    height: 100%;
+}
+
+/* Formulario */
+.login-form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    width: 100%;
+}
+
+.input-group label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    padding-left: 4px;
+}
+
+.input-wrapper {
+    position: relative;
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.input-wrapper input {
+    width: 100%;
+    padding: 10px 38px 10px 4px;
+    font-family: var(--font-sans);
+    font-size: 0.96rem;
+    color: var(--text-primary);
+    background-color: transparent;
+    border: none;
+    border-bottom: 1.5px solid var(--border-frame);
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+.input-wrapper input::placeholder {
+    color: #96a09d;
+}
+
+.input-wrapper input:focus {
+    border-bottom-color: var(--accent);
+}
+
+.input-icon {
+    position: absolute;
+    right: 6px;
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    pointer-events: none;
+}
+
+/* Botón Iniciar */
+.submit-btn {
+    margin: 14px auto 0;
+    padding: 10px 38px;
+    border-radius: 999px;
+    border: 1.5px solid var(--accent);
+    background-color: var(--accent);
+    color: #ffffff;
+    font-family: var(--font-sans);
+    font-size: 0.96rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.submit-btn:hover {
+    background-color: var(--accent-hover);
+    border-color: var(--accent-hover);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    #login-container {
+        padding: 20px 18px 28px;
+        border-radius: 20px;
+        min-height: auto;
+    }
+
+    .login-main {
+        margin-top: 26px;
+    }
+}

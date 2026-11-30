@@ -3,77 +3,125 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Simulador y Gestor de Juicios</title>
+    <title>Simulador y Gestor de Expedientes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <div id="container">
 
-        <header class="top-header">
-            <div class="brand">
-                <h1>Simulador y Gestor de Juicios</h1>
-            </div>
+        <!-- Cabecera y Navegación -->
+        <header class="top-bar">
+            <a href="#inicio" class="brand">
+                <span class="brand-dot" aria-hidden="true"></span>
+                <span class="brand-text">
+                    <strong>Nombre del</strong>
+                    <span>Simulador</span>
+                </span>
+            </a>
 
-            <nav aria-label="Navegación principal">
-                <button id="menuBtn" class="menu-toggle" aria-expanded="false" aria-controls="menuLista">
-                    ☰ Menú
-                </button>
-                <ul id="menuLista" class="menu-desplegable">
-                    <li><a href="index.html">Inicio</a></li>
-                    <li><a href="crear_cuenta.html">Crear cuenta</a></li>
-                    <li><a href="calendario.html">Calendario Interactivo</a></li>
-                    <li><a href="index.html">Blog</a></li>
-                    <li><a href="index.html">Contacto</a></li>
+            <nav class="main-nav" aria-label="Navegación principal">
+                <ul class="nav-links">
+                    <li><a href="#calendario">Calendario</a></li>
+                    <li><a href="#profesor">Profesor</a></li>
+                    <li><a href="#expedientes">Expedientes</a></li>
                 </ul>
-            </nav>
 
-            <div class="header-actions">
-                <a href="crear_cuenta.html" class="btn-outline">Iniciar sesión</a>
-                <a href="calendario.html" class="btn-primary">Ir al Calendario</a>
-            </div>
+                <div class="auth-actions">
+                    <a href="crear_cuenta.html" class="btn-pill">Registrar</a>
+                    <span class="auth-separator">/</span>
+                    <a href="inicio_sesion.html" class="btn-pill btn-primary">Iniciar Sesión</a>
+                </div>
+            </nav>
         </header>
 
-        <main class="layout-main">
-            <section id="content">
-                <div class="hero">
-                    <h2>Gestión y Simulación de Juicios</h2>
-                    <p>Organiza audiencias, expedientes y casos prácticos en un flujo de trabajo claro.</p>
+        <!-- Contenido Principal -->
+        <main id="content">
+
+            <!-- Columna Izquierda -->
+            <section class="hero-left" aria-labelledby="hero-title">
+                <div class="students-pill">
+                    <div class="avatar-stack" aria-hidden="true">
+                        <span class="avatar">👤</span>
+                        <span class="avatar">👤</span>
+                        <span class="avatar">👤</span>
+                    </div>
+                    <span class="students-text">Cantidad de Estudiantes</span>
                 </div>
 
-                <div class="cards-grid">
-                    <article class="card card-purple">
-                        <h3>Expedientes</h3>
-                        <p>Registro y seguimiento estructurado de casos y etapas procesales.</p>
-                    </article>
+                <article class="article">
+                    <h1 id="hero-title">Prácticas de <em>Procesos</em><br>Judiciales.</h1>
+                    <p>Organiza audiencias, expedientes y casos prácticos en un flujo de trabajo claro.</p>
+                </article>
 
-                    <article class="card card-teal">
-                        <h3>Audiencias</h3>
-                        <p>Control de fechas, turnos y recordatorios en el calendario.</p>
-                    </article>
+                <div class="cta-group">
+                    <a href="#simulador" class="btn-pill btn-cta-primary">Simulador</a>
+                    <a href="#asistente" class="btn-pill btn-cta-outline">Hablar con asistente</a>
+                </div>
 
-                    <article class="card card-blue">
-                        <h3>Simulación</h3>
-                        <p>Práctica de roles, pruebas y argumentos para tus casos.</p>
-                    </article>
+                <hr class="stats-divider">
+
+                <div class="stats-row">
+                    <div class="stat-item">
+                        <strong class="stat-number">2+</strong>
+                        <span class="stat-label">Profesores</span>
+                    </div>
+                    <div class="stat-item">
+                        <strong class="stat-number">24/7</strong>
+                        <span class="stat-label">Asistente</span>
+                    </div>
                 </div>
             </section>
 
-            <aside>
-                <h2>Barra Lateral</h2>
-                <form role="search">
-                    <input type="text" placeholder="Buscar expediente o caso..." aria-label="Buscar">
-                    <button type="submit">Buscar</button>
-                </form>
+            <!-- Columna Derecha (Ilustración Balanza y Mazo) -->
+            <aside class="hero-right" aria-label="Ilustración de procesos judiciales">
+                <div class="illustration-card">
+                    <svg class="justice-svg" viewBox="0 0 280 230" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Balanza de justicia y mazo">
+                        <!-- Base y pedestal de la balanza -->
+                        <line x1="135" y1="196" x2="225" y2="196" />
+                        <line x1="148" y1="185" x2="212" y2="185" />
+                        <line x1="180" y1="38" x2="180" y2="185" />
+                        <circle cx="180" cy="32" r="5.5" fill="#ffffff" />
+
+                        <!-- Brazo de la balanza -->
+                        <path d="M112 58 Q180 45 248 58" />
+
+                        <!-- Platillo izquierdo -->
+                        <line x1="112" y1="58" x2="88" y2="118" />
+                        <line x1="112" y1="58" x2="136" y2="118" />
+                        <path d="M82 118 Q112 135 142 118 Z" fill="#ffffff" />
+
+                        <!-- Platillo derecho -->
+                        <line x1="248" y1="58" x2="224" y2="118" />
+                        <line x1="248" y1="58" x2="272" y2="118" />
+                        <path d="M218 118 Q248 135 278 118 Z" fill="#ffffff" />
+
+                        <!-- Base del mazo -->
+                        <rect x="24" y="182" width="78" height="12" rx="4" fill="#ffffff" />
+                        <line x1="18" y1="196" x2="108" y2="196" />
+
+                        <!-- Mazo inclinado -->
+                        <g transform="rotate(-26 66 140)">
+                            <rect x="42" y="115" width="40" height="52" rx="5" fill="#ffffff" />
+                            <line x1="42" y1="127" x2="82" y2="127" />
+                            <line x1="42" y1="154" x2="82" y2="154" />
+                            <rect x="82" y="136" width="68" height="10" rx="3" fill="#ffffff" />
+                        </g>
+                    </svg>
+                </div>
             </aside>
+
         </main>
 
+        <!-- Pie de página -->
         <footer>
-            Derechos de autor &copy; 2026
+            Valeria González &copy; 2026
         </footer>
 
     </div>
 
-    <script src="main.js" defer></script>
 </body>
 </html>

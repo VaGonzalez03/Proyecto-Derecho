@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar Sesión</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="inicio_sesion.css">
+</head>
+<body>
+
+    <div id="login-container">
+
+        <!-- Botón superior del boceto -->
+        <header class="login-header">
+            <a href="index.html" class="back-btn">
+                <span aria-hidden="true">←</span>
+                Volver al inicio
+            </a>
+        </header>
+
+        <!-- Bloque central -->
+        <main class="login-main">
+            <h1>Iniciar <em>Sesión</em></h1>
+
+            <!-- Ícono de usuario central -->
+            <div class="profile-avatar-box" aria-hidden="true">
+                <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="32" cy="20" r="10" fill="currentColor" />
+                    <path d="M14 52c0-9.94 8.06-18 18-18s18 8.06 18 18" fill="currentColor" />
+                </svg>
+            </div>
+
+            <!-- Tu formulario original estilizado -->
+            <form class="login-form" action="#" method="post">
+                <div class="input-group">
+                    <label for="nombre">Nombre</label>
+                    <div class="input-wrapper">
+                        <input id="nombre" type="text" name="Nombre" placeholder="Ingresa tu nombre" required>
+                        <span class="input-icon" aria-hidden="true">👤</span>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="contrasena">Contraseña</label>
+                    <div class="input-wrapper">
+                        <input id="contrasena" type="password" name="Contrasena" placeholder="Ingresa tu contraseña" required>
+                        <span class="input-icon" aria-hidden="true">🔒</span>
+                    </div>
+                </div>
+
+                <button type="submit" class="submit-btn">Iniciar</button>
+            </form>
+        </main>
+
+    </div>
+
+</body>
+</html>

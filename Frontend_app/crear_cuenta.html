@@ -1,52 +1,89 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Crear Cuenta</title>
+    <title>Crear Cuenta — Simulador y Gestor de Expedientes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="crear_cuenta.css">
 </head>
 <body>
-    
-    <div id="container">
 
-        <header> 
-            <h1>Crear Cuenta</h1>
+    <div id="register-container">
+
+        <!-- Cabecera con botón Volver al inicio -->
+        <header class="register-header">
+            <a href="index.html" class="back-btn">
+                <span aria-hidden="true">←</span>
+                Volver al inicio
+            </a>
         </header>
-        
+
+        <!-- Contenido principal del formulario -->
+        <main class="register-main">
+            <h1 class="register-title">CREAR <em>CUENTA</em></h1>
+
+            <div class="profile-avatar-box" aria-hidden="true">
+                <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="32" cy="20" r="10" fill="currentColor" />
+                    <path d="M14 52c0-9.94 8.06-18 18-18s18 8.06 18 18" fill="currentColor" />
+                </svg>
+            </div>
+
+            <form class="register-form" action="#" method="post">
+                <!-- Campo Name -->
+                <div class="input-group">
+                    <label for="name" class="sr-only">Nombre completo</label>
+                    <input type="text" id="name" name="name" placeholder="Nombre" required>
+                    <span class="input-icon" aria-hidden="true">👤</span>
+                </div>
+
+                <!-- Campo Email -->
+                <div class="input-group">
+                    <label for="email" class="sr-only">Correo electrónico</label>
+                    <input type="email" id="email" name="email" placeholder="Correo electrónico" required>
+                    <span class="input-icon" aria-hidden="true">✉</span>
+                </div>
+
+                <!-- Campo Password -->
+                <div class="input-group">
+                    <label for="password" class="sr-only">Contraseña</label>
+                    <input type="password" id="password" name="password" placeholder="Contraseña" required>
+                    <span class="input-icon" aria-hidden="true">🔒</span>
+                </div>
+
+                <!-- Casilla Guardar -->
+                <div class="form-options">
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="guardar" id="guardar">
+                        <span>Guardar</span>
+                    </label>
+                </div>
+
+                <!-- Selector de Rol: Profesor / Estudiante -->
+                <div class="role-selector" role="radiogroup" aria-label="Tipo de usuario">
+                    <label class="role-pill">
+                        <input type="radio" name="rol" value="profesor" required>
+                        <span>Profesor</span>
+                    </label>
+
+                    <label class="role-pill">
+                        <input type="radio" name="rol" value="estudiante">
+                        <span>Estudiante</span>
+                    </label>
+                </div>
+
+                <!-- Botón Registrar -->
+                <button type="submit" class="submit-btn">Registrar</button>
+
+                <!-- Enlace Olvido contraseña? -->
+                <a href="#recuperar-contrasena" class="forgot-link">¿Olvidó su contraseña?</a>
+            </form>
+        </main>
+
     </div>
 
-    <nav>
-        <form action="#" method="post">
-
-        <div>
-            <label for="nombre">Nombre:</label>
-            <input id="nombre" type="text" name="Nombre">
-        </div>
-
-        <div>
-            <label for="apellido">Apellido:</label>
-            <input id="apellido" type="text" name="Apellido">
-        </div>
-
-        <div>
-            <label for="email">Email:</label>
-            <input id="email" type="email" name="Email">
-        </div>
-
-        <div>
-            <label for="password">Contraseña:</label>
-            <input id="password" type="password" name="Password">
-        </div>
-
-        <div>
-            <label for="materia">Materia:</label>
-            <input id="materia" type="text" name="Materia">
-        </div>
-
-        <input type="Submit" value="Crear Cuenta">
-    </form>
-    </nav>
-    
 </body>
 </html>
