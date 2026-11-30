@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listado Estudiantil</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="list-estudiante-prof.css">
+</head>
+<body>
+
+    <div id="container">
+
+        <!-- Cabecera principal -->
+        <header class="top-header">
+            <h1 class="page-title">Listado <em>Estudiantil</em></h1>
+            <a href="index.html" class="back-btn">Volver al inicio</a>
+        </header>
+
+        <!-- Barra de menú, filtros de materia y buscador -->
+        <div class="toolbar">
+            <button type="button" class="menu-toggle-btn" id="menuToggle" aria-expanded="true" aria-controls="sidebarNav">
+                Menu
+            </button>
+
+            <div class="subject-filters" role="group" aria-label="Filtrar por materia">
+                <button type="button" class="filter-pill" data-filter="Materia 1">Materia</button>
+                <button type="button" class="filter-pill" data-filter="Materia 2">Materia</button>
+            </div>
+
+            <div class="search-box">
+                <span class="search-icon" aria-hidden="true">🔍</span>
+                <label for="buscarEstudiante" class="sr-only">Buscar estudiante</label>
+                <input type="search" id="buscarEstudiante" placeholder="Buscar estudiante">
+            </div>
+        </div>
+
+        <!-- Cuerpo: Menú lateral + Tarjetas de estudiantes -->
+        <div class="workspace">
+            <aside id="sidebarNav" class="sidebar" aria-label="Navegación lateral">
+                <ul class="sidebar-list">
+                    <li><a href="list-estudiante-prof.html" class="active" aria-current="page">Listado Estudiantil</a></li>
+                    <li><a href="calendario.html">Calendario</a></li>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="simulador.html">Simulador</a></li>
+                    <li><a href="usuario.html">Usuario</a></li>
+                </ul>
+            </aside>
+
+            <main id="content" class="students-section" aria-label="Estudiantes registrados">
+                <div class="feed-header">
+                    <span class="feed-subtitle">Estudiantes registrados</span>
+                    <span class="badge-count" id="studentCount">0 estudiantes</span>
+                </div>
+
+                <div class="students-feed" id="studentsFeed">
+                    <article class="student-card">
+                        <div class="student-avatar" aria-hidden="true">
+                            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="32" cy="21" r="9" />
+                                <path d="M16 50c0-8.84 7.16-16 16-16s16 7.16 16 16" />
+                            </svg>
+                        </div>
+                        <div class="student-info">
+                            <h2 class="student-name">Nombre</h2>
+                            <p class="student-subject">Materia</p>
+                        </div>
+                    </article>
+
+                    <article class="student-card">
+                        <div class="student-avatar" aria-hidden="true">
+                            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="32" cy="21" r="9" />
+                                <path d="M16 50c0-8.84 7.16-16 16-16s16 7.16 16 16" />
+                            </svg>
+                        </div>
+                        <div class="student-info">
+                            <h2 class="student-name">Nombre</h2>
+                            <p class="student-subject">Materia</p>
+                        </div>
+                    </article>
+                </div>
+            </main>
+        </div>
+
+        <!-- Pie de página -->
+        <footer>
+            Valeria González &copy; 2026
+        </footer>
+
+    </div>
+
+</body>
+</html>
